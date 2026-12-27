@@ -5,18 +5,25 @@
 <title>Omarchy Debian stable APT repository</title>
 <style>
   body { max-width: 46rem; margin: 3rem auto; padding: 0 1rem; font: 1.05rem/1.6 system-ui, sans-serif; }
-  pre { background: #f3f5f7; border-radius: .4rem; overflow: auto; padding: 1rem; }
+  pre { background: #f3f5f7; border-radius: .4rem; white-space: pre-wrap; overflow-wrap: anywhere; padding: 1rem; }
 </style>
 <main>
 <h1>Omarchy Debian stable</h1>
 <p>APT repository for Debian 13 on amd64. Release <strong>51853262287</strong>.</p>
 <h2>Set up APT</h2>
-<p>Download the <a href="omarchy-debian.gpg">public signing key</a> and the <a href="omarchy.sources">APT source file</a>. The key fingerprint is <code>BB1A 33A3 26E4 E0E8 5435 C77B A2CA 60B4 BAC8 D0A6</code>.</p>
-<pre><code>sudo install -m 644 omarchy-debian.gpg /usr/share/keyrings/omarchy-debian.gpg
-sudo install -m 644 omarchy.sources /etc/apt/sources.list.d/omarchy-debian.sources
-sudo apt update
-sudo apt install omarchy-debian</code></pre>
+<p>Run these commands on Debian 13. The setup script downloads and verifies the repository signing key and source file.</p>
+<pre><code>wget -O omarchy-setup-apt.sh https://stavytskyi.github.io/omarchy-debian-apt/setup-apt.sh &amp;&amp;
+  bash omarchy-setup-apt.sh &amp;&amp;
+  sudo apt update &amp;&amp;
+  sudo apt install omarchy-debian</code></pre>
+<details>
+  <summary>Download the setup script with curl</summary>
+  <pre><code>curl -fsSLo omarchy-setup-apt.sh https://stavytskyi.github.io/omarchy-debian-apt/setup-apt.sh &amp;&amp;
+  bash omarchy-setup-apt.sh &amp;&amp;
+  sudo apt update &amp;&amp;
+  sudo apt install omarchy-debian</code></pre>
+</details>
 <p>Install <code>omarchy-hypr-rdp</code> for the optional remote desktop service. Package updates are available through regular APT upgrades.</p>
-<p><a href="dists/omarchy/InRelease">Signed release index</a> · <a href="dists/omarchy/main/binary-amd64/Packages">Package catalog</a></p>
+<p><a href="setup-apt.sh">Setup script</a> · <a href="omarchy-debian.gpg">Public signing key</a> · <a href="dists/omarchy/InRelease">Signed release index</a> · <a href="dists/omarchy/main/binary-amd64/Packages">Package catalog</a></p>
 </main>
 </html>
