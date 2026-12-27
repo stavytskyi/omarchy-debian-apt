@@ -1,0 +1,768 @@
+Package: gcc-17-base
+Source: gcc-17
+Version: 17-20261212-2
+Architecture: amd64
+Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
+Installed-Size: 108
+Breaks: gnat (<< 7)
+Filename: pool/gcc-17-base_17-20261212-2_amd64.deb
+Size: 40300
+MD5sum: 6137bdb1e2cc818be65d826cbe2c1ddb
+SHA1: 02ff59469105a258c6acad17d9bfbd0188dcdff6
+SHA256: 22cdd6cd62df1e54ee710742b4d7564737ae587f90137420e186854192412331
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://gcc.gnu.org/
+Description: GCC, the GNU Compiler Collection (base package)
+ This package contains files common to all languages and libraries
+ contained in the GNU Compiler Collection (GCC).
+
+Package: hyprland
+Source: hyprland (0.57.2+ds-1)
+Version: 0.57.2+ds-1+b1
+Architecture: amd64
+Maintainer: Debian Hyprland Maintainers <team+hyprland@tracker.debian.org>
+Installed-Size: 21306
+Depends: binutils, libgl1-mesa-dri, libaquamarine15 (>= 0.16.0), libc6 (>= 2.38), libcairo2 (>= 1.2.4), libcanberra0 (>= 0.2), libdrm2 (>= 2.4.116), libegl1, libeis1 (>= 1.0.0), libgbm1 (>= 7.11~1), libgcc-s1 (>= 13), libgles2 (>= 1.0.0), libglib2.0-0t64 (>= 2.40.0), libhyprcursor0 (>= 0.1.14), libhyprgraphics6 (>= 0.7.0), libhyprutils13 (>= 0.14.4), libhyprwire3 (>= 0.3.1), libinput10 (>= 1.30.0), liblcms2-2 (>= 2.2+git20110628), liblua5.5-0 (>= 5.5.0), libmuparser2v5 (>= 2.3.4), libpango-1.0-0 (>= 1.22.0), libpangocairo-1.0-0 (>= 1.14.0), libpixman-1-0 (>= 0.11.2), libre2-11-absl20260817, libreadline8t64 (>= 6.0), libstdc++6 (>= 16.2), libtomlplusplus3t64 (>= 3.2.0), libudis86-0 (>= 1.7.2+git20221013.5336633), libuuid1 (>= 2.16), libwayland-server0 (>= 1.23.0), libxcb-composite0, libxcb-errors0 (>= 1.0.1), libxcb-icccm4 (>= 0.4.2), libxcb-render0, libxcb-res0 (>= 1.10), libxcb-xfixes0, libxcb1, libxcursor1 (>> 1.1.2), libxkbcommon0 (>= 1.12.3)
+Recommends: libcap2-bin, xdg-desktop-portal-hyprland, xwayland
+Provides: hyprland-abi-5f53af4, hyprland-api-0.2
+Filename: pool/hyprland_0.57.2+ds-1+b1_amd64.deb
+Size: 5602884
+MD5sum: a6434b86a7208ce1641ebda8f11e07f4
+SHA1: 8dd19f75d6d57d07ecc82da986bea89acc8bca1d
+SHA256: 3174421b611972c4f3064b88db23e0dfaf63cd5080ff5a4d5fcda006410b2bdb
+Section: x11
+Priority: optional
+Multi-Arch: allowed
+Homepage: https://hypr.land
+Description: Dynamic tiling Wayland compositor
+ Hyprland is a 100% independent, dynamic tiling Wayland compositor that doesn't
+ sacrifice on its looks.
+ .
+ It provides the latest Wayland features, is highly customizable, has eyecandy,
+ powerful plugins, easy IPC, and many other features that improve quality of
+ life. Some of its features include:
+ .
+  - Eyecandy: gradient borders, blur, animations, shadows, etc.
+  - A lot of customization
+  - 100% independent, no wlroots, no libweston, no kwin, no mutter.
+  - Custom bezier curves for the best animations
+  - Powerful plugin support
+  - Built-in plugin manager
+  - Tearing support for better gaming performance
+  - Config reloaded instantly upon saving
+  - Fully dynamic workspaces
+  - Two built-in layouts and more available as plugins
+  - Global keybinds passed to your apps of choice
+  - Tiling/pseudotiling/floating/fullscreen windows
+  - Special workspaces (scratchpads)
+  - Window groups (tabbed mode)
+  - Powerful window/monitor/layer rules
+  - Socket-based IPC
+  - Native IME and Input Panels Support
+
+Package: hyprpicker
+Version: 0.4.8-1~bpo13+1
+Architecture: amd64
+Maintainer: Debian Hyprland Maintainers <team+hyprland@tracker.debian.org>
+Installed-Size: 382
+Depends: libc6 (>= 2.34), libcairo2 (>= 1.2.4), libgcc-s1 (>= 4.3), libhyprutils13 (>= 0.14.4), libstdc++6 (>= 13.1), libwayland-client0 (>= 1.20.0), libxkbcommon0 (>= 0.5.0)
+Filename: pool/hyprpicker_0.4.8-1~bpo13+1_amd64.deb
+Size: 97144
+MD5sum: 6db81806178a321f3fbc9b075b014a5f
+SHA1: 7ed319a493de64138d787ff91656d4af15259e94
+SHA256: 9e5d90b865236d6bc54872f582edadc9a75a27cb557515676f3094560777fdc8
+Section: x11
+Priority: optional
+Homepage: https://github.com/hyprwm/hyprpicker
+Description: wlroots-compatible Wayland color picker
+ Minimal color picker, that lets you select colors from the screen and output
+ them in formats such as HEX, RGB, or HSL, with optional clipboard copy and
+ zoom preview support.
+Commands: hyprpicker
+
+Package: hyprsunset
+Version: 0.4.0-1~bpo13+1
+Architecture: amd64
+Maintainer: Debian Hyprland Maintainers <team+hyprland@tracker.debian.org>
+Installed-Size: 328
+Depends: init-system-helpers (>= 1.52), libc6 (>= 2.38), libgcc-s1 (>= 4.3), libhyprlang2 (>= 0.6.8), libhyprutils12 (>= 0.13.1), libstdc++6 (>= 13.1), libwayland-client0 (>= 1.20.0)
+Filename: pool/hyprsunset_0.4.0-1~bpo13+1_amd64.deb
+Size: 106964
+MD5sum: 42f61cd01fb4a5b28e293e6102b626ab
+SHA1: 0aaf8452abc82f1765c15d64ec5cce5c2ae0964e
+SHA256: 80576095c13d869fc53111eb8fe275059ab42e776717d4f0b3c6683392b45e0b
+Section: x11
+Priority: optional
+Homepage: https://github.com/hyprwm/hyprsunset
+Description: Blue-light filter for Hyprland
+ Lightweight utility designed to enable a blue-light filter within the
+ Hyprland compositor. It adjusts the color temperature of the
+ display to reduce blue light emission.
+ .
+ Note: Relies on the compositor’s implementation of
+ hyprland-ctm-control-v1, making it effectively exclusive to Hyprland.
+ Requires Hyprland >= 0.45.0.
+
+Package: libabsl20260817
+Source: abseil
+Version: 20260817.0-1
+Architecture: amd64
+Maintainer: Matthias Klose <doko@debian.org>
+Installed-Size: 2925
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.4), libstdc++6 (>= 13.1)
+Filename: pool/libabsl20260817_20260817.0-1_amd64.deb
+Size: 590584
+MD5sum: 6687734c5fc1ee1b14c21c920c726892
+SHA1: f432af71680fb2d8cbae3fc9f1de7e6027e86b14
+SHA256: ee01ebdd014bcfdffd3e5d70ca91f1b0ba1022bae57653530206d3892ca96075
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://abseil.io/
+Description: extensions to the C++ standard library
+ Abseil is an open-source collection of C++ library code designed to augment the
+ C++ standard library. The Abseil library code is collected from Google's C++
+ codebase and has been extensively tested and used in production. In some cases,
+ Abseil provides pieces missing from the C++ standard; in others, Abseil
+ provides alternatives to the standard for special needs.
+ .
+ This package contains Abseil's shared libraries.
+
+Package: libaquamarine15
+Source: aquamarine
+Version: 0.16.0-3~bpo13+1
+Architecture: amd64
+Maintainer: Debian Hyprland Maintainers <team+hyprland@tracker.debian.org>
+Installed-Size: 1443
+Depends: libc6 (>= 2.38), libdisplay-info2 (>= 0.2.0), libdrm2 (>= 2.4.119), libegl1, libgbm1 (>= 21.3.0~rc1), libgcc-s1 (>= 4.3), libgles2, libhyprutils13 (>= 0.14.4), libinput10 (>= 1.26.0), libpixman-1-0 (>= 0.11.2), libseat1 (>= 0.8.0), libstdc++6 (>= 13.1), libudev1 (>= 183), libwayland-client0 (>= 1.20.0)
+Filename: pool/libaquamarine15_0.16.0-3~bpo13+1_amd64.deb
+Size: 410228
+MD5sum: dcac4164bb9e88c2fd327b0df42ea9a7
+SHA1: daf60114778b171b6a1285cc684cb6fbb0e524f8
+SHA256: 49ad8a463e0a2d8205c39de1d67bde9bfb5fd18941e9734786773cf705947843
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://wiki.hyprland.org/Hypr-Ecosystem/aquamarine/
+Description: Light-weight rendering library for Linux (binary files)
+ Aquamarine is a very light Linux rendering backend library.
+ It provides basic abstractions for an application to render on a
+ Wayland session (in a window) or a native DRM session.
+ .
+ It is agnostic of the rendering API (Vulkan/OpenGL) and designed
+ to be lightweight, performant, and minimal.
+ .
+ Aquamarine provides no bindings for other languages. It is
+ C++-only
+ .
+ This package includes the binaries for the aquamarine library.
+
+Package: libcpptrace1
+Source: cpptrace
+Version: 1.0.4-2~bpo13+1
+Architecture: amd64
+Maintainer: Michael Lloyd <michael@micl.dev>
+Installed-Size: 547
+Depends: libc6 (>= 2.35), libdwarf1 (>= 1:0.11.1), libstdc++6 (>= 14), libunwind8
+Filename: pool/libcpptrace1_1.0.4-2~bpo13+1_amd64.deb
+Size: 187604
+MD5sum: 3c14942cf5558ee4f057f5d59b554e4c
+SHA1: 547bf36c2dc237e445fd2defb3618ef26eab597b
+SHA256: 530efb8251834700ae772c761e1d76ed24ccbcad918a4a1f94d755c6d24e2821
+Section: libs
+Priority: optional
+Homepage: https://github.com/jeremy-rifkin/cpptrace
+Description: simple, portable, and self-contained C++ stacktrace library
+ Cpptrace is a simple and portable C++ stacktrace library supporting
+ C++11 and newer. It provides human-readable stack traces with source
+ file names, line numbers, and function names. It can also capture
+ stack traces from thrown exceptions for debugging and crash diagnostics.
+
+Package: libhyprcursor0
+Source: hyprcursor
+Version: 0.1.14-1~bpo13+1
+Architecture: amd64
+Maintainer: Debian Hyprland Maintainers <team+hyprland@tracker.debian.org>
+Installed-Size: 403
+Depends: libc6 (>= 2.38), libcairo2 (>= 1.2.4), libgcc-s1 (>= 4.3), libglib2.0-0t64 (>= 2.12.0), libhyprlang2 (>= 0.6.8), librsvg2-2 (>= 2.46.0), libstdc++6 (>= 13.1), libtomlplusplus3t64 (>= 3.2.0), libzip5 (>= 0.11.2)
+Filename: pool/libhyprcursor0_0.1.14-1~bpo13+1_amd64.deb
+Size: 134876
+MD5sum: 1fd28084d3ad409b80436f1bf17d30ed
+SHA1: 6bb9ae82c120c2058de12c47aef43e005465b01a
+SHA256: 9cbbf9ba588f0a2ed9a70083321cf888396babe751653d1b6f319a2fa541ffb8
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://github.com/hyprwm/hyprcursor
+Description: hyprland cursor format, library and utilities
+ hyprcursor is the cursor format, and associated files and utilities
+ for Hyprland.
+ .
+ This package contains hyprcursor; a cursor format, library and
+ utilities for Hyprland.
+
+Package: libhyprgraphics6
+Source: hyprgraphics
+Version: 0.7.0-2~bpo13+1+omarchy13lab1
+Architecture: amd64
+Maintainer: Debian Hyprland Maintainers <team+hyprland@tracker.debian.org>
+Installed-Size: 250
+Depends: libc6 (>= 2.34), libcairo2 (>= 1.2.4), libgcc-s1 (>= 4.3), libglib2.0-0t64 (>= 2.12.0), libheif1 (>= 1.0.0), libhyprutils13 (>= 0.14.4), libjpeg62-turbo (>= 1.3.1), libjxl0.11 (>= 0.7.0), libmagic1t64 (>= 5.12), libpango-1.0-0 (>= 1.20.0), libpangocairo-1.0-0 (>= 1.14.0), libpng16-16t64 (>= 1.6.46), librsvg2-2 (>= 2.46.0), libstdc++6 (>= 13.1), libwebp7 (>= 1.5.0)
+Filename: pool/libhyprgraphics6_0.7.0-2~bpo13+1+omarchy13lab1_amd64.deb
+Size: 82248
+MD5sum: 73b9a5416de8c6328cda4baa0d6dec33
+SHA1: 001bbc0471b3f1c1d07295074c160c78bfa514e2
+SHA256: 855046ae0dde05a8d7758b416cec45072f607a2ac472065e9d462d8296aa52d7
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://github.com/hyprwm/hyprgraphics
+Description: C++ graphics utility library for Hyprland - library
+ Hyprgraphics is a small C++ library with graphics / resource related utilities
+ used across the hypr* ecosystem.
+
+Package: libhyprlang2
+Source: hyprlang
+Version: 0.6.8-4~bpo13+2
+Architecture: amd64
+Maintainer: Debian Hyprland Maintainers <team+hyprland@tracker.debian.org>
+Installed-Size: 256
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 4.3), libhyprutils13 (>= 0.14.4), libstdc++6 (>= 13.1)
+Filename: pool/libhyprlang2_0.6.8-4~bpo13+2_amd64.deb
+Size: 89328
+MD5sum: 087e581fecaff9dc7cc7c1c9bd47ee7c
+SHA1: bab7afa82ca2bc2e73bc6e8e4cca272d8cbeba80
+SHA256: 585049f20330e83e81b766275ebd307faf603af48ac503263a8203009321e6bf
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://github.com/hyprwm/hyprlang/
+Description: Fast and user-friendly configuration language (library files)
+ The hypr configuration language is an extremely efficient, yet easy to
+ work with, configuration language for Linux applications.
+ .
+ It's user-friendly, easy to grasp, and easy to implement.
+ .
+ This package contains the shared object.
+
+Package: libhyprutils12
+Source: hyprutils
+Version: 0.13.1-2~bpo13+1
+Architecture: amd64
+Maintainer: Debian Hyprland Maintainers <team+hyprland@tracker.debian.org>
+Installed-Size: 434
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 4.3), libpixman-1-0 (>= 0.25.2), libstdc++6 (>= 14)
+Filename: pool/libhyprutils12_0.13.1-2~bpo13+1_amd64.deb
+Size: 150064
+MD5sum: 4c36e4d02240aff13f97001ca753c508
+SHA1: 19ce111584f64f15d02b8b4779c4a2ec95e93907
+SHA256: 5d6b145146e2c733bc95468c282673cab87c9977e8c707dceff2808f4f0dbe1d
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://github.com/hyprwm/hyprutils
+Description: Utilities used across the Hyprland ecosystem (library)
+ Hyprutils is a small C++ library for utilities used across the Hyprland
+ window manager ecosystem.
+ .
+ This package contains the binary shared library.
+
+Package: libhyprutils13
+Source: hyprutils
+Version: 0.14.4-2~bpo13+1
+Architecture: amd64
+Maintainer: Debian Hyprland Maintainers <team+hyprland@tracker.debian.org>
+Installed-Size: 622
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 4.3), libpixman-1-0 (>= 0.25.2), libstdc++6 (>= 14)
+Filename: pool/libhyprutils13_0.14.4-2~bpo13+1_amd64.deb
+Size: 213892
+MD5sum: 0d0ee504f9f037f45dea1d8a85d2cc39
+SHA1: 25b5c9949962d64835061c883a2853b7f7ee4365
+SHA256: 9005d1f5fc1806d2486c81067024aed023563a0ba744f61177fbb4751a78c23c
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://github.com/hyprwm/hyprutils
+Description: Utilities used across the Hyprland ecosystem (library)
+ Hyprutils is a small C++ library for utilities used across the Hyprland
+ window manager ecosystem.
+ .
+ This package contains the binary shared library.
+
+Package: libhyprwire3
+Source: hyprwire
+Version: 0.3.1-4~bpo13+1+omarchy13lab1
+Architecture: amd64
+Maintainer: Debian Hyprland Maintainers <team+hyprland@tracker.debian.org>
+Installed-Size: 417
+Depends: libc6 (>= 2.38), libffi8 (>= 3.4), libgcc-s1 (>= 4.3), libhyprutils13 (>= 0.14.4), libstdc++6 (>= 14)
+Filename: pool/libhyprwire3_0.3.1-4~bpo13+1+omarchy13lab1_amd64.deb
+Size: 131648
+MD5sum: c67f9bc1e1c40614ee6d0d89ba94b7ba
+SHA1: e292063f3de34ac32186bad93f40a86869d74231
+SHA256: 3c78d6f1ec0f322a7b5fd0a44e25234c4e090acea81a94c5ce59fb897e05de20
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://github.com/hyprwm/hyprwire
+Description: Fast and consistent wire protocol for IPC -- binary files
+ Hyprwire is a fast and consistent wire protocol, and its implementation. This
+ is essentially a "method" for processes to talk to each other. It is heavily
+ inspired by Wayland, and heavily anti-inspired by D-Bus.
+ .
+ Hyprwire is:
+  - Strict: both sides need to be on the same page to communicate. No "random
+    data" is allowed.
+  - Fast: initial handshakes are very simple and allow for quick information
+    exchange (including one-shot operations)
+  - Simple to use: the API uses modern C++ and abstracts away any
+    memory-sensitive operations
+  - Simple internally: the protocol itself is simple and straightforward to
+    parse / write your own implementation
+ .
+ This package contains the shared library needed for running applications which
+ use this library.
+
+Package: libinput-bin
+Source: libinput
+Version: 1.33.1-1
+Architecture: amd64
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 183
+Depends: libc6 (>= 2.38), libevdev2 (>= 1.10.0), libudev1 (>= 183), libwacom9 (>= 2.0.0)
+Filename: pool/libinput-bin_1.33.1-1_amd64.deb
+Size: 30644
+MD5sum: e04a351a5c80e48dc33bd6e672b5ed91
+SHA1: 4ad7eaa87da34bb54a18a04daa62bcc99d87a883
+SHA256: e3e8a86808f3c6e55e6278501ba5732dbd188c46b18c8c9c10d84f0748cc9b08
+Section: libs
+Priority: optional
+Multi-Arch: foreign
+Homepage: https://www.freedesktop.org/wiki/Software/libinput/
+Description: input device management and event handling library - udev quirks
+ libinput is a library that handles input devices for display servers and
+ other applications that need to directly deal with input devices.
+ .
+ It provides device detection, device handling, input device event
+ processing and abstraction to minimize the amount of custom input
+ code the user of libinput needs to provide the common set of
+ functionality that users expect.
+ .
+ This package includes the udev quirks database and helpers.
+
+Package: libinput10
+Source: libinput
+Version: 1.33.1-1
+Architecture: amd64
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 507
+Depends: libc6 (>= 2.38), libevdev2 (>= 1.10.0), libmtdev1t64 (>= 1.1.0), libudev1 (>= 183), libwacom9 (>= 2.18.0), libinput-bin (>= 1.33.1-1)
+Filename: pool/libinput10_1.33.1-1_amd64.deb
+Size: 173756
+MD5sum: f2d29f25fe9e9f15fa91fcdef9120a80
+SHA1: 82d7a02de23aafd38ea26e4f1828b9dcc533e93f
+SHA256: 11f0619d6eae3416a145aa533b379c21157725f30873c0ead3566b4c39b11c67
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://www.freedesktop.org/wiki/Software/libinput/
+Description: input device management and event handling library - shared library
+ libinput is a library that handles input devices for display servers and
+ other applications that need to directly deal with input devices.
+ .
+ It provides device detection, device handling, input device event
+ processing and abstraction to minimize the amount of custom input
+ code the user of libinput needs to provide the common set of
+ functionality that users expect.
+ .
+ This package includes the shared library.
+
+Package: liblua5.5-0
+Source: lua5.5
+Version: 5.5.1-2+omarchy13lab3
+Architecture: amd64
+Maintainer: Debian Lua Team <pkg-lua-devel@lists.alioth.debian.org>
+Installed-Size: 601
+Depends: libc6 (>= 2.38), libstdc++6 (>= 4.1.1)
+Filename: pool/liblua5.5-0_5.5.1-2+omarchy13lab3_amd64.deb
+Size: 156592
+MD5sum: abd2687e36f6cb693af82c35297577e4
+SHA1: a38674582d57089f22a1e75080d3b9032b73bc24
+SHA256: b4b751da0eabece4ef9c98c19ea736594c02401222f2a05a2b44e70285a28bc3
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: http://www.lua.org
+Description: Shared library for the Lua interpreter version 5.5
+ Lua is a powerful, light-weight programming language designed for extending
+ applications.  The language engine is accessible as a library, having a C
+ API which allows the application to exchange data with Lua programs and also
+ to extend Lua with C functions.  Lua is also used as a general-purpose,
+ stand-alone language through the simple command line interpreter provided.
+ .
+ This package contains runtime libraries.  You shouldn't need to install it
+ explicitly.
+
+Package: libre2-11
+Source: re2 (20251105-2)
+Version: 20251105-2+b1
+Architecture: amd64
+Maintainer: Debian Commons <re2@packages.debian.org>
+Installed-Size: 461
+Depends: libabsl20260817 (>= 20260817.0-0~), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Provides: libre2-11-absl20260817
+Built-Using: unicode-data (= 17.0.0-2)
+Filename: pool/libre2-11_20251105-2+b1_amd64.deb
+Size: 174928
+MD5sum: 65ccda0512811e849cd4029b72d3a630
+SHA1: 0e692faca986017db2ff6b11c550af9a74d9ff39
+SHA256: 24fbdee36e39da0e47e23bcd21af14f930dcb7c20fb3d96fb81baa9c247179bb
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://github.com/google/re2
+Description: efficient, principled regular expression library
+ RE2 is a fast, safe, thread-friendly alternative to backtracking regular
+ expression engines like those used in PCRE, Perl, and Python. It is a C++
+ library.
+ .
+ RE2 uses automata theory to guarantee that regular expression searches run in
+ time linear in the size of the input. RE2 implements memory limits, so that
+ searches can be constrained to a fixed amount of memory. RE2 is engineered to
+ use a small fixed C++ stack footprint no matter what inputs or regular
+ expressions it must process; thus RE2 is useful in multithreaded environments
+ where thread stacks cannot grow arbitrarily large.
+ .
+ On large inputs, RE2 is often much faster than backtracking engines; its use
+ of automata theory lets it apply optimizations that the others cannot.
+
+Package: libstdc++6
+Source: gcc-17
+Version: 17-20261212-2
+Architecture: amd64
+Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
+Installed-Size: 3310
+Depends: gcc-17-base (= 17-20261212-2), libc6 (>= 2.38), libgcc-s1 (>= 4.3)
+Conflicts: scim (<< 1.4.2-1)
+Breaks: gcc-4.3 (<< 4.3.6-1), gcc-4.4 (<< 4.4.6-4), gcc-4.5 (<< 4.5.3-2)
+Replaces: libstdc++6-17-dbg (<< 4.9.0-3)
+Filename: pool/libstdc++6_17-20261212-2_amd64.deb
+Size: 821404
+MD5sum: 518a675ec35c9a09383d56bf925f217f
+SHA1: 61f5611b04503b78bee9851abf5f1daf3b5738fd
+SHA256: c5b06a7a6fd8045bcca204af1087240fcf4af25ad20791620000edfda5944441
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://gcc.gnu.org/
+Description: GNU Standard C++ Library v3
+ This package contains an additional runtime library for C++ programs
+ built with the GNU compiler.
+ .
+ libstdc++-v3 is a complete rewrite from the previous libstdc++-v2, which
+ was included up to g++-2.95. The first version of libstdc++-v3 appeared
+ in g++-3.0.
+
+Package: libudis86-0
+Source: udis86
+Version: 1.7.2+git20221013.5336633-2~bpo13+1
+Architecture: amd64
+Maintainer: Debian Hyprland Maintainers <team+hyprland@tracker.debian.org>
+Installed-Size: 971
+Depends: libc6 (>= 2.4)
+Filename: pool/libudis86-0_1.7.2+git20221013.5336633-2~bpo13+1_amd64.deb
+Size: 46792
+MD5sum: fbb50796fd70841ab6d12a4a0da291d2
+SHA1: fc97d61b93b3463580b83d96b27e84874c4bfeed
+SHA256: 2fd346983b4e5a6675cc22a157eccec6b21227ce01565c981e6d6f009936b500
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://github.com/canihavesomecoffee/udis86
+Description: Disassembler for x86 and x86-64 class ISA (library)
+ Udis86 is a disassembler for the x86 and x86-64 class of instruction
+ set architectures. It consists of a C library called libudis86 which
+ provides a clean and simple interface to decode and inspect a stream
+ of raw binary data as disassembled instructions in a structured manner,
+ and a command line tool called udcli that incorporates the library.
+ .
+ This package contains the main library.
+
+Package: libwacom9
+Source: libwacom
+Version: 2.20.0-1
+Architecture: amd64
+Maintainer: Timo Aaltonen <tjaalton@debian.org>
+Installed-Size: 83
+Depends: libc6 (>= 2.38), libevdev2 (>= 1.6.901), libglib2.0-0t64 (>= 2.68.0), libgudev-1.0-0 (>= 146), libwacom-common
+Suggests: libwacom-bin (= 2.20.0-1)
+Filename: pool/libwacom9_2.20.0-1_amd64.deb
+Size: 26520
+MD5sum: e25981c0b62a8b2f26d7d5a00c2b86cc
+SHA1: f2b4164cb0823a44cfd2e0a0f4ac62ebb8b55348
+SHA256: 20542df020f98ddf199702b8a93ca922e0b28406af7f945cda9c188dca4bb1c3
+Section: libs
+Priority: optional
+Multi-Arch: same
+Description: Wacom model feature query library
+ libwacom is a library to identify wacom tablets and their model-specific
+ features. It provides easy access to information such as "is this a built-in
+ on-screen tablet", "what is the size of this model", etc.
+
+Package: libxkbcommon-tools
+Source: libxkbcommon
+Version: 1.13.3-1~omarchy13lab1
+Architecture: amd64
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 481
+Depends: libc6 (>= 2.38), libwayland-client0 (>= 1.20.0), libxcb-xkb1, libxcb1, libxkbcommon-x11-0 (>= 0.5.0), libxkbcommon0 (>= 1.12.3), libxkbregistry0 (>= 1.12.3)
+Filename: pool/libxkbcommon-tools_1.13.3-1~omarchy13lab1_amd64.deb
+Size: 75736
+MD5sum: a2020d976108bf826745c04c4d5d0dd5
+SHA1: 53aff1480e783a485575be516ac734f74957a565
+SHA256: 8577d4c17923e7bbdfea233dc1fba757358ffe36719248b0bf59ec82c4124e2b
+Section: graphics
+Priority: optional
+Multi-Arch: foreign
+Homepage: https://www.xkbcommon.org/
+Description: library interface to the XKB compiler - tools
+ xkbcommon is a library to handle keyboard descriptions, including loading them
+ from disk, parsing them and handling their state. It's mainly meant for client
+ toolkits, window systems, and other system applications; currently that
+ includes Wayland, kmscon, GTK+, Clutter, and more.
+ .
+ This package contains the xkbcli tool to interact with XKB keymaps.
+ .
+ More information about X.Org can be found at:
+ <URL:http://www.X.org>
+ .
+ This module can be found at
+ https://github.com/xkbcommon/libxkbcommon.git
+
+Package: libxkbcommon-x11-0
+Source: libxkbcommon
+Version: 1.13.3-1~omarchy13lab1
+Architecture: amd64
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 68
+Depends: libxkbcommon0 (= 1.13.3-1~omarchy13lab1), libc6 (>= 2.38), libxcb-xkb1, libxcb1 (>= 1.6)
+Filename: pool/libxkbcommon-x11-0_1.13.3-1~omarchy13lab1_amd64.deb
+Size: 21200
+MD5sum: b0a92f33f21f54b8fca94c9006c56dfe
+SHA1: 5243fe8e168de348cc6e18c2d7941632bc2527fe
+SHA256: 73a775d132d4672dbbeccc70d7abc233da38b4792786f6e341f25cd887eb5ce6
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://www.xkbcommon.org/
+Description: library to create keymaps with the XKB X11 protocol
+ This package provides an add-on library called xkbcommon-x11, to support
+ creating keymaps with the XKB X11 protocol, by querying the X server directly.
+ .
+ More information about X.Org can be found at:
+ <URL:http://www.X.org>
+ .
+ This module can be found at
+ https://github.com/xkbcommon/libxkbcommon.git
+
+Package: libxkbcommon0
+Source: libxkbcommon
+Version: 1.13.3-1~omarchy13lab1
+Architecture: amd64
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 405
+Depends: xkb-data, libc6 (>= 2.38)
+Filename: pool/libxkbcommon0_1.13.3-1~omarchy13lab1_amd64.deb
+Size: 148260
+MD5sum: 8e7a45a3343d5a6692cc357e6009f347
+SHA1: e1ac6d35bfefc0ae0ce974c2ac4e9a691de285bc
+SHA256: 44bb3aa99444883b6d5c29b6bcc87bd2718d3e6e5cbe968d1684779a76fff538
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://www.xkbcommon.org/
+Description: library interface to the XKB compiler - shared library
+ This package provides a library to handle keyboard descriptions, including
+ loading them from disk, parsing them and handling their state. It's mainly
+ meant for client toolkits, window systems, and other system applications;
+ currently that includes Wayland, kmscon, GTK+, Clutter, and more.
+ .
+ More information about X.Org can be found at:
+ <URL:http://www.X.org>
+ .
+ This module can be found at
+ https://github.com/xkbcommon/libxkbcommon.git
+
+Package: libxkbregistry0
+Source: libxkbcommon
+Version: 1.13.3-1~omarchy13lab1
+Architecture: amd64
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 58
+Depends: libxkbcommon0 (= 1.13.3-1~omarchy13lab1), libc6 (>= 2.38), libxml2 (>= 2.7.4)
+Filename: pool/libxkbregistry0_1.13.3-1~omarchy13lab1_amd64.deb
+Size: 17700
+MD5sum: 25c73983513980d5de875dd96c30fcb7
+SHA1: 5b51e5d8d5379e5d354b0e4d1a794b88c24baac3
+SHA256: d0a2ed46beaaa76c7ceacb5a6ca3d12bc55d33f5052fcc465d142b2d9433e7c1
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://www.xkbcommon.org/
+Description: library to query available RMLVO
+ This package provides an add-on library called xkbregistry, which is used
+ to query available RMLVO instead of parsing evdev.xml directly.
+ .
+ More information about X.Org can be found at:
+ <URL:http://www.X.org>
+ .
+ This module can be found at
+ https://github.com/xkbcommon/libxkbcommon.git
+
+Package: omarchy-debian
+Version: 4.6.1+debian13.2-3+9+1
+Architecture: all
+Maintainer: Omarchy for Debian maintainers <stavytskyi@users.noreply.github.com>
+Depends: omarchy-desktop (= 4.6.1+debian13.2-3+9+1), omarchy-hyprland-titlebars (= 4.6.1+debian13.2-3+9+1)
+Filename: pool/omarchy-debian_4.6.1+debian13.2-3+9+1_all.deb
+Size: 1532
+MD5sum: 2f3a76ce9217f6a81d5b44b8d470c0ae
+SHA1: 4ca2a65bf4cc559976d3ac0262c017d8766ec3e0
+SHA256: 1271411b7605a97e94820c3fbde1c93bef253b8055fb9c1de01e24df902b9d1f
+Section: x11
+Priority: optional
+Homepage: https://github.com/stavytskyi/omarchy-debian
+Description: Omarchy desktop with native titlebars for Debian 13
+
+Package: omarchy-desktop
+Version: 4.6.1+debian13.2-3+9+1
+Architecture: amd64
+Maintainer: Omarchy for Debian maintainers <stavytskyi@users.noreply.github.com>
+Depends: adwaita-icon-theme, bash-completion, bat, bc, btop, ca-certificates, chromium, cliphist, curl, dbus, dbus-bin, dbus-user-session, dconf-cli, desktop-file-utils, eza, fd-find, fontconfig, fonts-font-awesome, fonts-jetbrains-mono, fonts-noto-color-emoji, foot, fzf, gawk, gcc-17-base (= 17-20261212-2), git, grim, gsettings-desktop-schemas, gum, hyprland (= 0.57.2+ds-1+b1), hyprpicker (= 0.4.8-1~bpo13+1), hyprsunset (= 0.4.0-1~bpo13+1), imagemagick, inotify-tools, jq, libabsl20260817 (= 20260817.0-1), libaquamarine15 (= 0.16.0-3~bpo13+1), libcpptrace1 (= 1.0.4-2~bpo13+1), libegl-mesa0, libgbm1, libgl1-mesa-dri, libglib2.0-bin, libgtk-3-bin, libhyprcursor0 (= 0.1.14-1~bpo13+1), libhyprgraphics6 (= 0.7.0-2~bpo13+1+omarchy13lab1), libhyprlang2 (= 0.6.8-4~bpo13+2), libhyprutils12 (= 0.13.1-2~bpo13+1), libhyprutils13 (= 0.14.4-2~bpo13+1), libhyprwire3 (= 0.3.1-4~bpo13+1+omarchy13lab1), libinput-bin (= 1.33.1-1), libinput10 (= 1.33.1-1), liblua5.5-0 (= 5.5.1-2+omarchy13lab3), libmagic1t64, libnotify-bin, libpam-runtime, libpam0g, libpipewire-0.3-0t64, libqt6dbus6, libqt6network6, libqt6opengl6, libqt6quick6, libqt6quickcontrols2-6, libqt6svg6, libre2-11 (= 20251105-2+b1), libstdc++6 (= 17-20261212-2), libudis86-0 (= 1.7.2+git20221013.5336633-2~bpo13+1), libva-drm2, libwacom9 (= 2.20.0-1), libxkbcommon-tools (= 1.13.3-1~omarchy13lab1), libxkbcommon-x11-0 (= 1.13.3-1~omarchy13lab1), libxkbcommon0 (= 1.13.3-1~omarchy13lab1), libxkbregistry0 (= 1.13.3-1~omarchy13lab1), mesa-vulkan-drivers, neovim, pipewire, pipewire-audio, pipewire-bin, pipewire-pulse, polkitd, python3, qml6-module-assets-downloader, qml6-module-qml, qml6-module-qmltime, qml6-module-qt-labs-animation, qml6-module-qt-labs-folderlistmodel, qml6-module-qt-labs-platform, qml6-module-qt-labs-qmlmodels, qml6-module-qt-labs-settings, qml6-module-qt-labs-sharedimage, qml6-module-qt-labs-wavefrontmesh, qml6-module-qtcore, qml6-module-qtnetwork, qml6-module-qtqml, qml6-module-qtqml-models, qml6-module-qtqml-workerscript, qml6-module-qtqml-xmllistmodel, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-dialogs, qml6-module-qtquick-effects, qml6-module-qtquick-layouts, qml6-module-qtquick-localstorage, qml6-module-qtquick-nativestyle, qml6-module-qtquick-particles, qml6-module-qtquick-shapes, qml6-module-qtquick-templates, qml6-module-qtquick-tooling, qml6-module-qtquick-vectorimage, qml6-module-qtquick-window, qml6-module-qttest, qt6-image-formats-plugins, qt6-qpa-plugins, qt6-svg-plugins, qt6-wayland, quickshell (= 0.3.2-1~omarchy13lab1), ripgrep, rtkit, slurp, socat, starship, thunar, tmux, unzip, uwsm (= 0.27.3+ds-1~bpo13+1), wireplumber, wl-clipboard, xdg-desktop-portal, xdg-desktop-portal-gtk, xdg-desktop-portal-hyprland (= 1.4.1-1~bpo13+1), xdg-terminal-exec, xdg-utils, xkb-data, xwayland, zlib1g, zoxide
+Filename: pool/omarchy-desktop_4.6.1+debian13.2-3+9+1_amd64.deb
+Size: 85883376
+MD5sum: cb272fc9e53980de492854e6b569dae1
+SHA1: da343637f06739995dafba723deba3e3e55caaea
+SHA256: 265a2e690a8114f46e58601662c5fd3875f4df760edaef2995661a84cbc3a556
+Section: x11
+Priority: optional
+Homepage: https://github.com/stavytskyi/omarchy-debian
+Description: Omarchy desktop and built-in shell plugins for Debian 13
+
+Package: omarchy-hypr-rdp
+Version: 0.1.11+mic.e783e83.pacer.ed9cfe0-3+9+1
+Architecture: amd64
+Maintainer: Omarchy Debian maintainers <stavytskyi@users.noreply.github.com>
+Depends: hyprland (>= 0.57.2), systemd, python3 (>= 3.11), iproute2, pipewire, pipewire-pulse, wireplumber, libc6 (>= 2.39), libgbm1, libgcc-s1, libpam0g, libpipewire-0.3-0t64, libstdc++6, libva2, libva-drm2, libxkbcommon0, zlib1g
+Enhances: omarchy-desktop
+Filename: pool/omarchy-hypr-rdp_0.1.11+mic.e783e83.pacer.ed9cfe0-3+9+1_amd64.deb
+Size: 6151992
+MD5sum: 29c24a607f07a9749047ac029dc4e316
+SHA1: d42a9452f430c9dbe76bb75ce2f2ead4f6f3971b
+SHA256: 8f74ff44280b0424951463a3a92788265b548b4fb3948df8b44e89385904d220
+Section: x11
+Priority: optional
+Description: Optional Hyprland RDP service with native microphone support
+ Provides an authenticated, loopback-only RDP service for a Hyprland
+ desktop account. The account opts in through its Hyprland profile.
+
+Package: omarchy-hyprland-titlebars
+Version: 4.6.1+debian13.2-3+9+1
+Architecture: amd64
+Maintainer: Omarchy for Debian maintainers <stavytskyi@users.noreply.github.com>
+Depends: hyprland (= 0.57.2+ds-1+b1), libc6, libcairo2, libgcc-s1, libgles2, libhyprgraphics6 (= 0.7.0-2~bpo13+1+omarchy13lab1), libhyprutils13 (= 0.14.4-2~bpo13+1), liblua5.5-0 (= 5.5.1-2+omarchy13lab3), libpixman-1-0, libstdc++6 (= 17-20261212-2), libwayland-server0
+Filename: pool/omarchy-hyprland-titlebars_4.6.1+debian13.2-3+9+1_amd64.deb
+Size: 183656
+MD5sum: ae02873b08424c715b0c82336f6c4c98
+SHA1: 8156351610ab71f0656c3d68cf2c5914eb176180
+SHA256: 12c3c15dad6db6d154e3f01af0a686fbf0c4a9dcd0aaab41f4dda07a49f2dbe2
+Section: x11
+Priority: optional
+Homepage: https://github.com/stavytskyi/omarchy-debian
+Description: Omarchy titlebars for the paired Hyprland ABI
+
+Package: quickshell
+Version: 0.3.2-1~omarchy13lab1
+Architecture: amd64
+Maintainer: Michael Lloyd <michael@micl.dev>
+Installed-Size: 6979
+Depends: libc6 (>= 2.38), libcpptrace1 (>= 1.0.4), libdrm2 (>= 2.4.109), libegl1, libgbm1 (>= 21.3.0~rc1), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.80.0), libjemalloc2 (>= 5.3.0), libopengl0, libpam0g (>= 1.4.0), libpipewire-0.3-0t64 (>= 0.3.1), libpolkit-agent-1-0 (>= 0.99), libpolkit-gobject-1-0 (>= 0.94), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.4.0), libqt6network6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6waylandclient6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 14), libwayland-client0 (>= 1.20.0), libxcb1, qt6-base-private-abi (= 6.8.2), qt6-declarative-private-abi (= 6.8.2), qt6-waylandclient-private-abi (= 6.8.2), hicolor-icon-theme, qt6-svg-plugins, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts
+Filename: pool/quickshell_0.3.2-1~omarchy13lab1_amd64.deb
+Size: 1599024
+MD5sum: ef7bfa27702b87f813a3910a36db5c8b
+SHA1: 5e8dad870c0cecd69271af7c121cd6dd351be54e
+SHA256: c8405ea7ab36250f98c2451425ee5c1efdd4c1f3d74858f7164f51473841ed71
+Section: x11
+Priority: optional
+Homepage: https://quickshell.org/
+Description: flexible QtQuick-based desktop shell toolkit
+ Quickshell is a toolkit for building status bars, widgets,
+ lockscreens, and other desktop components using Qt6 and QtQuick.
+ It supports both Wayland and X11, with integrations for PipeWire,
+ MPRIS, system tray, PAM, Bluetooth, and compositor-specific
+ features for Hyprland and Sway/i3. Configuration is done
+ declaratively in QML with live hot-reloading.
+
+Package: uwsm
+Version: 0.27.3+ds-1~bpo13+1
+Architecture: all
+Maintainer: Debian Hyprland Maintainers <team+hyprland@tracker.debian.org>
+Installed-Size: 374
+Depends: python3-dbus, python3-xdg, systemd, python3:any
+Recommends: fuzzel | wofi | rofi | tofi | bemenu | wmenu, inotify-tools, libnotify-bin, whiptail
+Suggests: dbus-broker
+Filename: pool/uwsm_0.27.3+ds-1~bpo13+1_all.deb
+Size: 92884
+MD5sum: 5adbcb4d74287b9036a28572fcd1ef1c
+SHA1: 5dc56249cdfdef618ffed9c13e968c24058f5129
+SHA256: 18625ed42722a47dec78cc4a38599930ca74e120a71d368940c268698f3e9a4f
+Section: x11
+Priority: optional
+Homepage: https://github.com/Vladimir-csp/uwsm
+Description: Wayland session manager for standalone compositors
+ uwsm (Universal Wayland Session Manager) provides a lightweight, modular
+ session management framework for Wayland environments based on systemd user
+ units and various helpers.
+ .
+ It handles various session-related tasks for standalone Wayland compositors,
+ such as:
+   - startup from login shell or DM
+   - dynamic loading and cleanup of environment variables for graphical session
+   - binding lifetime of graphical session and login session together
+ .
+ It sets the stage for systemd to do launch and lifecycle management,
+ XDG autostart, clean shutdown.
+ .
+ dbus-broker is recommended for better systemd integration and environment
+ cleanup.
+
+Package: xdg-desktop-portal-hyprland
+Version: 1.4.1-1~bpo13+1
+Architecture: amd64
+Maintainer: Debian Hyprland Maintainers <team+hyprland@tracker.debian.org>
+Installed-Size: 972
+Depends: libc6 (>= 2.38), libdrm2 (>= 2.4.109), libgbm1 (>= 21.3.0~rc1), libgcc-s1 (>= 4.3), libhyprlang2 (>= 0.6.8), libhyprutils12 (>= 0.13.1), libpipewire-0.3-0t64 (>= 0.3.1), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.1.2), libqt6widgets6 (>= 6.1.2), libsdbus-c++2 (>= 2.1.0), libstdc++6 (>= 13.1), libuuid1 (>= 2.16), libwayland-client0 (>= 1.20.0)
+Recommends: xdg-desktop-portal-gtk
+Filename: pool/xdg-desktop-portal-hyprland_1.4.1-1~bpo13+1_amd64.deb
+Size: 291860
+MD5sum: bd1ab6eba82f9dec7240084102ced812
+SHA1: ad0f453b6ffbd16ea899aeea754ea8df6972a71a
+SHA256: d7941051e2fd114467707bd29d5faf60ed2e3417ffab6bd717fea60fbc1f731d
+Section: x11
+Priority: optional
+Homepage: https://github.com/hyprwm/xdg-desktop-portal-hyprland
+Description: XDG Desktop Portal backend for Hyprland
+ This package provides an XDG Desktop Portal backend for Hyprland.
+ It is a program that lets other applications communicate swiftly with
+ the compositor through D-Bus.
+ .
+ You do not have to use xdg-desktop-portal-hyprland. Hyprland will work
+ with xdg-desktop-portal-wlr, but xdg-desktop-portal-hyprland has
+ more features, such as window sharing.
+ .
+ On the other hand, xdg-desktop-portal-hyprland will work on other
+ wlroots-based compositors, although limited to the xdg-desktop-portal-wlr
+ features (other will be disabled).
+

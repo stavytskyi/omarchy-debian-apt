@@ -1,0 +1,19 @@
+Architectures: amd64
+Codename: omarchy
+Components: main
+Date: Fri, 25 Dec 2026 21:55:18 +0000
+Label: Omarchy-Debian
+Origin: Omarchy-Debian
+Suite: omarchy
+MD5Sum:
+ 508f84f9acec1adf9675dfe121a08665            36703 main/binary-amd64/Packages
+ d9179d633569cfd1c8ac8b56acef91ac            11849 main/binary-amd64/Packages.gz
+SHA1:
+ 9ab29d296d69bc2a07366251580e1d15da9e5bad            36703 main/binary-amd64/Packages
+ a56853cfe6b51e43759425dc3c702dd0d9e997e7            11849 main/binary-amd64/Packages.gz
+SHA256:
+ 91864be9461aff60990d597902c3b1ac66ad48d091fa4f4a0703d60a92197372            36703 main/binary-amd64/Packages
+ 60324538a6909b9219f8eb745713b3108d1135af04b1eaa98483da7885f9487a            11849 main/binary-amd64/Packages.gz
+SHA512:
+ 02c3b2d826ae7623e7871d289803cb721cc940ffa1319a67341c67c0e8170db838fe7d1c0328f11e74984641eac1f247032ceb98240c6776b39d8c0594d84caa            36703 main/binary-amd64/Packages
+ ffccf4a7f58acb2a116a2ce903795729b0c1bdc1761e858567f79af821b905d20abbf9ff151aaec6ba8f392152b8036c1cf0298044f1e7fd2221cbb47a7847b4            11849 main/binary-amd64/Packages.gz
